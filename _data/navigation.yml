@@ -21,7 +21,7 @@ main:
  #   url: /portfolio/
 
   - title: "CV"
-    url: /files/JosiahAIsafety.pdf
+    url: /files/Josiah_AI_safety.pdf
     
   - title: "Blog Posts"
     url: "https://josiahwrites.hashnode.dev/"
