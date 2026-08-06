@@ -11,9 +11,9 @@ I am an independent AI safety researcher with a background in cybersecurity, wor
 
 Professionally, I spent time as a Cybersecurity Governance, Risk and Compliance Analyst, where I led work on risk assessments and remediation, security awareness, policy engagements, and security compliance audits based on standards like ISO 27001 and PCI DSS. That experience shapes how I approach AI safety now. I am less interested in AI safety as an abstract principle and more interested in how it actually gets implemented and sustained. 
 
-I have since moved into independent research on AI safety, including work on governing AI red-teaming, prompt injection in LLMs, and adversarial machine learning. I was recently accepted into the AI Safety Fundamentals Fellowship, run by MIT's AI Alignment group. 
+I have since moved into independent research on AI safety and Governance, including work on governing AI red-teaming, prompt injection in LLMs, and adversarial machine learning. I recently completed the AI Safety Fundamentals Fellowship, run by MIT's AI Alignment group. I recently joined the MangroveOne Alpha Research Cohort as an AI Safety Researcher.
 
-Beyond my AI safety work, I co-host a podcast called _Still Figuring Tech Out_, where we discuss the world of emerging technology from a security perspective, and also help early-career techies break into the field as we navigate it ourselves.
+Beyond my AI safety and Cybersecurity work, I co-host a podcast called _Still Figuring Tech Out_, where we discuss the world of emerging technology from a security perspective, and also help early-career techies break into the field as we navigate it ourselves.
 
 
 
