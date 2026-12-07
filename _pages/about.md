@@ -1,16 +1,18 @@
 ---
 permalink: /
 title: "Josiah Obeka"
-description: "AI safety researcher working on agent trust, model evaluations, and security."
+description: "AI safety researcher and technical generalist working on AI-enabled cybersecurity, model security, and AI governance."
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I’m an AI safety researcher with a background in cybersecurity. I build evaluations to study how AI agents behave when they rely on one another, how models make security decisions under uncertainty, and how deployment choices affect model risk.
+I’m an AI safety researcher and technical generalist with a background in cybersecurity. My research spans AI-enabled cybersecurity, the security of AI models, and AI governance. I design evaluations to understand how models and agents fail, how reliably AI can support security decisions, and how deployment and oversight choices shape risk.
 
-I’m interested in graduate research and lab collaborations on agent safety, model evaluations, and AI security. I also lead research and talent-development programs that help people build practical AI skills and produce rigorous research.
+I also build and run programs that help people do AI safety research and develop practical AI skills. I lead BASE Research’s Paper-to-Practice team and oversee operations, talent outreach, and education programs as co-founder and COO of 1Talent Africa. On my technical blog, [The Security Lens](https://hashnode.com/@josiahwrites), I write about topics such as deceptive alignment and the governance of AI red-teaming.
+
+I graduated **2nd in a cohort of approximately 77** with First Class Honours in Cybersecurity Science from the Federal University of Technology, Minna (CGPA **4.62/5.00**). I received the Vice-Chancellor’s Full Scholarship and the department’s Academic Distinction Award.
 
 ## Selected research
 
@@ -30,6 +32,12 @@ I’m extending RAND’s proportional evaluation framework by checking coding re
 
 I’m developing a 32-cell factorial vignette evaluation to test how language models prioritize incidents when the evidence is incomplete. The design uses a CVSS-anchored scoring rubric to assess model judgments.
 
+### Machine learning for network intrusion detection
+
+I built an end-to-end MLOps pipeline on the UNSW-NB15 benchmark. It automates training and hyperparameter tuning across three ensemble models, masks sensitive fields, and serves predictions through a FastAPI endpoint.
+
+[Intrusion detection code](https://github.com/josiahob/ML_Intrusion_Detection)
+
 ## Research leadership and operations
 
 I lead a five-person team at **BASE Research**, where I design the Paper-to-Practice program and coordinate research sprints that help members extend existing AI security papers. As **co-founder and COO of 1Talent Africa**, I lead operations, talent outreach, and recurring education programs. Our in-person workshops have trained 80+ participants in practical AI skills.
@@ -42,6 +50,6 @@ I submitted feedback to the European Commission’s consultation on draft EU AI 
 
 ## Background
 
-I earned a B.Tech. in Cybersecurity Science from the Federal University of Technology, Minna, graduating with First Class Honours and ranking 2nd in a cohort of approximately 77 students. Before focusing on AI safety, I worked in cybersecurity governance, risk, and compliance at CyberPlural.
+I completed the AI Safety Fundamentals Fellowship run by MIT AI Alignment (MAIA), studying reward misspecification, AI control, and compute governance. At CyberPlural, I worked in cybersecurity governance, risk, and compliance, supporting risk assessments and remediation under ISO/IEC 27001 and PCI DSS.
 
 [Email](mailto:josiahobeka1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/josiah-obeka) · [GitHub](https://github.com/0xjobek) · [Technical blog](https://hashnode.com/@josiahwrites)
