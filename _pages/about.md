@@ -14,8 +14,6 @@ I also build and run programs that help people do AI safety research and develop
 
 Beyond my AI safety and Cybersecurity work, I co-host a podcast called *Still Figuring Tech Out*, where we discuss the world of emerging technology from a security perspective and also help early-career techies break into the field as we navigate it ourselves.
 
-I graduated **2nd in a cohort of approximately 77** with First Class Honours in Cybersecurity Science from the Federal University of Technology, Minna (CGPA **4.62/5.00**). I received the Vice-Chancellor’s Full Scholarship and the department’s Academic Distinction Award.
-
 ## Selected research
 
 ### Agentic Experience: UX Criteria for Trust in Agent-to-Agent Interaction
