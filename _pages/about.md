@@ -1,80 +1,47 @@
 ---
 permalink: /
-title: "👋Hey there, I'm Josiah!"
+title: "Josiah Obeka"
+description: "AI safety researcher working on agent trust, model evaluations, and security."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am an independent AI safety researcher with a background in cybersecurity, working at the intersection of security and governance. My focus is on making AI systems safer and more accountable.
+I’m an AI safety researcher with a background in cybersecurity. I build evaluations to study how AI agents behave when they rely on one another, how models make security decisions under uncertainty, and how deployment choices affect model risk.
 
-Professionally, I spent time as a Cybersecurity Governance, Risk and Compliance Analyst, where I led work on risk assessments and remediation, security awareness, policy engagements, and security compliance audits based on standards like ISO 27001 and PCI DSS. That experience shapes how I approach AI safety now. I am less interested in AI safety as an abstract principle and more interested in how it actually gets implemented and sustained. 
+I’m interested in graduate research and lab collaborations on agent safety, model evaluations, and AI security. I also lead research and talent-development programs that help people build practical AI skills and produce rigorous research.
 
-I have since moved into independent research on AI safety and Governance, including work on governing AI red-teaming, prompt injection in LLMs, and adversarial machine learning. I recently completed the AI Safety Fundamentals Fellowship, run by MIT's AI Alignment group. I recently joined the MangroveOne Alpha Research Cohort as an AI Safety Researcher.
+## Selected research
 
-Beyond my AI safety and Cybersecurity work, I co-host a podcast called _Still Figuring Tech Out_, where we discuss the world of emerging technology from a security perspective, and also help early-career techies break into the field as we navigate it ourselves.
+### Agentic Experience: UX Criteria for Trust in Agent-to-Agent Interaction
 
+**Sentient Futures · Co-authored manuscript submitted to arXiv, December 2026**
 
+I led the technical work, building the multi-agent environment, scenarios, and deterministic evaluation harness end to end. The study covered 35 goals across cybersecurity, healthcare, and commerce and ran 1,300 experiments. We used the results to examine where trust and contract failures arose and make the case for enforcing agent contracts within the system.
 
-# Selected Projects
+[Evaluation code](https://github.com/veripol/agentic_trust)
 
-**Evaluating LLM Reasoning in High-Stakes Security Contexts (ongoing):**
+### Safety evaluation of open-weight models
 
-An ongoing research project developing a vignette-based evaluation framework to assess how large language models reason through security incident triage scenarios. Each vignette presents a realistic, ambiguous incident with incomplete information, probing whether models can make calibrated judgments under uncertainty and time pressure.  The work aims to contribute a structured failure taxonomy for LLM decision-making in high-stakes security contexts, targeting NeurIPS 2026 ML Safety workshop.
+I’m extending RAND’s proportional evaluation framework by checking coding reliability across ten model families and adding deployment timing as a dimension of the assessment. The manuscript is in final revision.
 
-**EU AI Act Consultation — Critical Infrastructure (ongoing):**
+### LLM judgment in security incident triage
 
-An ongoing contribution to a structured consultation on the EU AI Act, where i focus specifically on Section 3.2: Governing High-Risk AI Systems in Critical Infrastructure. Drawing on my cybersecurity and GRC background to assess ambiguities in risk classification and contribute practitioner perspectives on how the regulatory framework maps onto real operational security environments.
+I’m developing a 32-cell factorial vignette evaluation to test how language models prioritize incidents when the evidence is incomplete. The design uses a CVSS-anchored scoring rubric to assess model judgments.
 
-**ML Network Intrusion Detection Pipeline:**
+## Research leadership and operations
 
-A production-ready MLOps pipeline for network intrusion detection, built on the UNSW-NB15 benchmark dataset. The pipeline automates training and hyperparameter tuning across three ensemble models: Random Forest, Extra Trees, and Gradient Boosting, while selecting the best performer based on accuracy and F1-score, with Extra Trees achieving ~94.5% accuracy. The system includes a FastAPI-based REST API for real-time predictions, a web interface, and privacy-preserving transformations including IP anonymization and sensitive data masking. [Repo](https://github.com/josiahob/ML_Intrusion_Detection.git)
+I lead a five-person team at **BASE Research**, where I design the Paper-to-Practice program and coordinate research sprints that help members extend existing AI security papers. As **co-founder and COO of 1Talent Africa**, I lead operations, talent outreach, and recurring education programs. Our in-person workshops have trained 80+ participants in practical AI skills.
 
-<!--
- You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
+[Program leadership and public engagement](/engagement/)
 
+## Governance and technical writing
 
-======
-Like many other Jekyll-based GitHub Pages templates, Academic Pages makes you separate the website's content from its form. The content & metadata of your website are in structured Markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various Markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
+I submitted feedback to the European Commission’s consultation on draft EU AI Act guidelines for high-risk classification, including how practitioners should classify monitoring-only systems in critical infrastructure when manual or redundant fallback is unavailable. [Consultation and selected writing](/governance/)
 
-Many of the features of dynamic content management systems (like Wordpress) can be achieved in this fashion, using a fraction of the computational resources and with far less vulnerability to hacking and DDoSing. You can also modify the theme to your heart's content without touching the content of your site. If you get to a point where you've broken something in Jekyll/HTML/CSS beyond repair, your Markdown files describing your talks, publications, etc. are safe. You can rollback the changes or even delete the repository and start over - just be sure to save the Markdown files! You can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
+## Background
 
-For those users that need more advanced functionality, the template also supports the following popular tools:
-- [MathJax](https://www.mathjax.org/) for mathematical equations
-- [Mermaid](https://mermaid.js.org/) for diagraming
-- [Plotly](https://plotly.com/javascript/) for plotting
+I earned a B.Tech. in Cybersecurity Science from the Federal University of Technology, Minna, graduating with First Class Honours and ranking 2nd in a cohort of approximately 77 students. Before focusing on AI safety, I worked in cybersecurity governance, risk, and compliance at CyberPlural.
 
-Getting started
-======
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this template](https://github.com/academicpages/academicpages.github.io) by clicking the "Use this template" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](https://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
-
-Site-wide configuration
-------
-The main configuration file for the site is in the base directory in [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), which defines the content in the sidebars and other site-wide features. You will need to replace the default variables with ones about yourself and your site's github repository. The configuration file for the top menu is in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). For example, if you don't have a portfolio or blog posts, you can remove those items from that navigation.yml file to remove them from the header. 
-
-Create content & metadata
-------
-For site content, there is one Markdown file for each type of content, which are stored in directories like _publications, _talks, _posts, _teaching, or _pages. For example, each talk is a Markdown file in the [_talks directory](https://github.com/academicpages/academicpages.github.io/tree/master/_talks). At the top of each Markdown file is structured data in YAML about the talk, which the theme will parse to do lots of cool stuff. The same structured data about a talk is used to generate the list of talks on the [Talks page](https://academicpages.github.io/talks), each [individual page](https://academicpages.github.io/talks/2012-03-01-talk-1) for specific talks, the talks section for the [CV page](https://academicpages.github.io/cv), and the [map of places you've given a talk](https://academicpages.github.io/talkmap.html) (if you run this [python file](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.py) or [Jupyter notebook](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb), which creates the HTML for the map based on the contents of the _talks directory).
-
-**Markdown generator**
-
-The repository includes [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual Markdown files that will be properly formatted for the Academic Pages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the Markdown files, then commit and push them to the GitHub repository.
-
-How to edit your site's GitHub repository
-------
-Many people use a git client to create files on their local computer and then push them to GitHub's servers. If you are not familiar with git, you can directly edit these configuration and Markdown files directly in the github.com interface. Navigate to a file (like [this one](https://github.com/academicpages/academicpages.github.io/blob/master/_talks/2012-03-01-talk-1.md) and click the pencil icon in the top right of the content preview (to the right of the "Raw | Blame | History" buttons). You can delete a file by clicking the trashcan icon to the right of the pencil icon. You can also create new files or upload files by navigating to a directory and clicking the "Create new file" or "Upload files" buttons. 
-
-Example: editing a Markdown file for a talk
-![Editing a Markdown file for a talk](/images/editing-talk.png)
-
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
--->
+[Email](mailto:josiahobeka1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/josiah-obeka) · [GitHub](https://github.com/0xjobek) · [Technical blog](https://hashnode.com/@josiahwrites)
