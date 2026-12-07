@@ -8,9 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-I’m an AI safety researcher and technical generalist with a background in cybersecurity. My research spans AI-enabled cybersecurity, the security of AI models, and AI governance. I design evaluations to understand how models and agents fail, how reliably AI can support security decisions, and how deployment and oversight choices shape risk.
+I’m an AI safety researcher and technical generalist with a background in cybersecurity. My research interests span AI-enabled security, multi-agent interaction and safety, AI model security, and AI governance. I recently completed the Sentient Futures AI Safety Fellowship, where I studied how AI agents establish and maintain trust in cybersecurity, commerce, and healthcare scenarios.
 
-I also build and run programs that help people do AI safety research and develop practical AI skills. I lead BASE Research’s Paper-to-Practice team and oversee operations, talent outreach, and education programs as co-founder and COO of 1Talent Africa. On my technical blog, [The Security Lens](https://hashnode.com/@josiahwrites), I write about topics such as deceptive alignment and the governance of AI red-teaming.
+I also build and run programs that help people conduct AI safety research and develop practical AI skills. As co-founder and COO of 1Talent Africa, I oversee operations, community building, and educational programming. I lead BASE Research’s Paper-to-Practice team, which helps members build on existing research. On my technical blog, [The Security Lens](https://hashnode.com/@josiahwrites), I write about AI, cybersecurity, and where the two intersect.
+
+I co-host *Still Figuring Tech Out*, a podcast where we explore emerging technology through a security lens and share what we’re learning to help people start their careers in tech.
 
 I graduated **2nd in a cohort of approximately 77** with First Class Honours in Cybersecurity Science from the Federal University of Technology, Minna (CGPA **4.62/5.00**). I received the Vice-Chancellor’s Full Scholarship and the department’s Academic Distinction Award.
 
