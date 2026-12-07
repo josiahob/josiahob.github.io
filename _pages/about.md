@@ -8,11 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-I’m an AI safety researcher and technical generalist with a background in cybersecurity. My research interests span AI-enabled security, multi-agent interaction and safety, AI model security, and AI governance. I recently completed the Sentient Futures AI Safety Fellowship, where I studied how AI agents establish and maintain trust in cybersecurity, commerce, and healthcare scenarios.
+I am an AI safety researcher and technical generalist with a background in cybersecurity. My research interest spans AI-enabled security, multiagent interaction and safety, security of AI models, and AI governance. I recently just completed the sentient futures AI safety fellowship where i worked on multi agent trust, focusing on domains like cybersecurity, commerce and healthcare.
 
-I also build and run programs that help people conduct AI safety research and develop practical AI skills. As co-founder and COO of 1Talent Africa, I oversee operations, community building, and educational programming. I lead BASE Research’s Paper-to-Practice team, which helps members build on existing research. On my technical blog, [The Security Lens](https://hashnode.com/@josiahwrites), I write about AI, cybersecurity, and where the two intersect.
+I also build and run programs that help people do AI safety research and develop practical AI skills. I oversee operations, community building, and education programs as co-founder and COO of 1Talent Africa. I lead BASE Research’s Paper-to-Practice team. On my technical blog, [The Security Lens](https://hashnode.com/@josiahwrites), I write about topics in Security and AI.
 
-I co-host *Still Figuring Tech Out*, a podcast where we explore emerging technology through a security lens and share what we’re learning to help people start their careers in tech.
+Beyond my AI safety and Cybersecurity work, I co-host a podcast called *Still Figuring Tech Out*, where we discuss the world of emerging technology from a security perspective and also help early-career techies break into the field as we navigate it ourselves.
 
 I graduated **2nd in a cohort of approximately 77** with First Class Honours in Cybersecurity Science from the Federal University of Technology, Minna (CGPA **4.62/5.00**). I received the Vice-Chancellor’s Full Scholarship and the department’s Academic Distinction Award.
 
