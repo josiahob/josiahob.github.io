@@ -1,0 +1,346 @@
+/* ==========================================================================
+   VISUAL POLISH
+   Presentation-only layer. Uses CSS custom properties from the theme files
+   (_default_light.scss / _default_dark.scss) so light and dark mode both work.
+   No content is generated or changed here.
+   ========================================================================== */
+
+/* Page background: a soft colour glow behind the masthead area */
+body {
+  background-image: var(--global-page-glow);
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--global-accent-color);
+  color: #fff;
+}
+
+/* Keyboard focus that is visible in both themes */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--global-accent-color);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Masthead / navigation
+   -------------------------------------------------------------------------- */
+
+.masthead {
+  border-top: 3px solid;
+  border-image: var(--global-accent-gradient) 1;
+  box-shadow: 0 1px 0 var(--global-border-color), 0 8px 24px rgba(15, 23, 42, 0.04);
+
+  &::after {
+    display: none;
+  }
+}
+
+.greedy-nav,
+.greedy-nav button,
+.masthead__menu-item {
+  background: transparent;
+}
+
+.masthead {
+  background: var(--global-bg-color);
+}
+
+.masthead__menu-item {
+  font-weight: 500;
+  letter-spacing: 0.005em;
+
+  &--lg {
+    font-size: 1.05rem;
+    letter-spacing: -0.01em;
+
+    a {
+      color: var(--global-heading-color);
+    }
+  }
+}
+
+.greedy-nav .visible-links a:before {
+  height: 3px;
+  border-radius: 3px;
+  background: var(--global-accent-gradient);
+}
+
+.masthead__menu-item.selected a {
+  color: var(--global-link-color);
+  border-bottom: 0;
+
+  &:before {
+    transform: scaleX(1);
+  }
+
+  &:hover {
+    color: var(--global-link-color);
+    border-bottom: 0;
+  }
+}
+
+.greedy-nav .hidden-links {
+  border-radius: 10px;
+  box-shadow: var(--global-shadow-soft);
+  background: var(--global-bg-color);
+
+  a:hover {
+    background: var(--global-surface-color);
+  }
+}
+
+#theme-toggle a {
+  border-radius: 50%;
+  transition: background 0.2s ease-in-out;
+
+  &:hover {
+    background: var(--global-surface-color);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Sidebar / author profile
+   -------------------------------------------------------------------------- */
+
+.author__avatar img {
+  border: 0 !important;
+  padding: 0 !important;
+  box-shadow: 0 0 0 3px var(--global-bg-color), 0 0 0 5px var(--global-accent-color), var(--global-shadow-soft);
+  transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+
+  &:hover {
+    transform: scale(1.02);
+  }
+}
+
+.sidebar .author__name {
+  color: var(--global-heading-color);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.author__bio {
+  color: var(--global-text-color-light);
+  font-size: 0.9rem !important;
+  line-height: 1.45 !important;
+}
+
+.sidebar .author__urls-wrapper {
+  .btn--inverse {
+    color: var(--global-link-color) !important;
+    background: transparent;
+    border: 1px solid var(--global-link-color) !important;
+    border-radius: 999px;
+    padding: 0.45em 1.2em;
+    font-size: 0.8rem;
+
+    &:hover {
+      color: #fff !important;
+      background: var(--global-accent-gradient);
+      border-color: transparent !important;
+    }
+  }
+}
+
+.author__urls {
+  border-radius: 10px;
+
+  li {
+    margin-bottom: 0;
+  }
+
+  a {
+    border-radius: 8px;
+    padding: 0.4rem 0.5rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: background 0.2s ease-in-out, color 0.2s ease-in-out;
+
+    &:hover {
+      text-decoration: none;
+      color: var(--global-link-color);
+      background: var(--global-surface-color);
+    }
+
+    i {
+      color: var(--global-accent-color);
+    }
+  }
+}
+
+.sidebar p,
+.sidebar li {
+  font-size: 0.9rem;
+}
+
+/* --------------------------------------------------------------------------
+   Page content: type, headings, links
+   -------------------------------------------------------------------------- */
+
+.page__content {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+
+  p,
+  li {
+    font-size: 1.0625rem;
+  }
+
+  a {
+    color: var(--global-link-color);
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: rgba(14, 159, 154, 0.45);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 3px;
+    transition: color 0.2s ease-in-out, text-decoration-color 0.2s ease-in-out;
+
+    &:hover {
+      color: var(--global-link-color-hover);
+      text-decoration-color: var(--global-accent-color);
+    }
+  }
+}
+
+.page__title {
+  color: var(--global-heading-color);
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  padding-bottom: 0.45em;
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 64px;
+    height: 4px;
+    border-radius: 4px;
+    background: var(--global-accent-gradient);
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--global-heading-color);
+  letter-spacing: -0.015em;
+}
+
+.page__content h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 2.4em;
+  padding-bottom: 0.45em;
+  font-size: 1.5rem;
+  font-weight: 700;
+  border-bottom: 1px solid var(--global-border-color);
+
+  &::before {
+    content: "";
+    flex: 0 0 auto;
+    width: 6px;
+    height: 1.15em;
+    border-radius: 3px;
+    background: var(--global-accent-gradient);
+  }
+}
+
+.page__content h3 {
+  margin-top: 1.8em;
+  font-size: 1.2rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+/* Bold-only lines (e.g. venue / role lines) read as small accent labels */
+.page__content p > strong:only-child {
+  display: inline-block;
+  padding: 0.15em 0.75em;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.5;
+  color: var(--global-link-color);
+  background: var(--global-surface-color);
+  border: 1px solid var(--global-border-color);
+  border-radius: 999px;
+}
+
+.page__content strong {
+  color: var(--global-heading-color);
+  font-weight: 650;
+}
+
+.page__content ul li::marker {
+  color: var(--global-accent-color);
+}
+
+/* Soft reading measure: keep long paragraphs comfortable */
+.page__content p,
+.page__content ul,
+.page__content ol {
+  max-width: 46rem;
+}
+
+.page__content code,
+.page__content p > code {
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+
+.page__footer {
+  border-top: 1px solid var(--global-border-color);
+  box-shadow: 0 -8px 24px rgba(15, 23, 42, 0.04);
+
+  a {
+    transition: color 0.2s ease-in-out;
+
+    &:hover {
+      color: var(--global-link-color);
+      text-decoration: none;
+    }
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Buttons and tags (used by other pages in the template)
+   -------------------------------------------------------------------------- */
+
+.btn {
+  border-radius: 999px;
+  background: var(--global-accent-gradient);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+
+  &:hover {
+    background: var(--global-accent-gradient);
+    transform: translateY(-1px);
+    box-shadow: var(--global-shadow-soft);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Respect reduced-motion preferences
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

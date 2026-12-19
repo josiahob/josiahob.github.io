@@ -36,21 +36,30 @@ $sidebar-screen-min-width   : 1024px;
 
 /* Dark theme for the site */
 html[data-theme="dark"] {
-    --global-base-color                 : #{$primary-color};
-    --global-bg-color                   : #{$background};
-    --global-footer-bg-color            : #{$background};
-    --global-border-color               : #{$light-gray};
-    --global-dark-border-color          : #{$background-light};
-    --global-code-background-color      : #fafafa;
-    --global-code-text-color            : #{$darker-gray};
-    --global-fig-caption-color          : #{$light-gray};
-    --global-link-color                 : #{$link};
-    --global-link-color-hover           : #{$link-dark};
-    --global-link-color-visited         : #{$link-light};
-    --global-masthead-link-color        : #{$text};
-    --global-masthead-link-color-hover  : #{$primary-color};
-    --global-text-color                 : #{$text};
-    --global-text-color-light           : #f3f3f3;
-    --global-thead-color                : #{$background-lighter};
+    --global-base-color                 : #38bdf8;
+    --global-bg-color                   : #0b1220;
+    --global-footer-bg-color            : #0e1626;
+    --global-border-color               : #26344d;
+    --global-dark-border-color          : #33445f;
+    --global-code-background-color      : #121c30;
+    --global-code-text-color            : #cbd5e1;
+    --global-fig-caption-color          : #94a3b8;
+    --global-link-color                 : #5cc8f0;
+    --global-link-color-hover           : #a5e3fb;
+    --global-link-color-visited         : #b4a7f5;
+    --global-masthead-link-color        : #e2e8f0;
+    --global-masthead-link-color-hover  : #5cc8f0;
+    --global-text-color                 : #e2e8f0;
+    --global-text-color-light           : #94a3b8;
+    --global-thead-color                : #121c30;
+
+    /* Added for the visual refresh */
+    --global-heading-color              : #f8fafc;
+    --global-surface-color              : #111a2d;
+    --global-accent-color               : #2dd4bf;
+    --global-accent-gradient            : linear-gradient(135deg, #38bdf8 0%, #2dd4bf 100%);
+    --global-shadow-soft                : 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(0, 0, 0, 0.30);
+    --global-page-glow                  : radial-gradient(900px 420px at 85% -80px, rgba(45, 212, 191, 0.10), transparent 70%),
+                                          radial-gradient(800px 380px at 10% -60px, rgba(56, 189, 248, 0.10), transparent 70%);
 }
 
