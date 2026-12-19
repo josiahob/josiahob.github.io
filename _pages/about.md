@@ -50,6 +50,6 @@ I submitted feedback to the European Commission’s consultation on draft EU AI 
 
 ## Background
 
-I completed the AI Safety Fundamentals Fellowship run by MIT AI Alignment (MAIA), studying reward misspecification, AI control, and compute governance. At CyberPlural, I worked in cybersecurity governance, risk, and compliance, supporting risk assessments and remediation under ISO/IEC 27001 and PCI DSS.
+At CyberPlural, I worked as a Governance, Risk, and Compliance (GRC) Analyst. I conducted qualitative and quantitative cybersecurity risk assessments, coordinated remediation efforts, and supported compliance audits against ISO/IEC 27001 and PCI DSS.
 
 [Email](mailto:josiahobeka1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/josiah-obeka) · [GitHub](https://github.com/0xjobek) · [Technical blog](https://hashnode.com/@josiahwrites)
